@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de Preço de Costura Grátis | Ateliê Pro</title>
+<meta name="description" content="Calcule quanto cobrar por conserto, ajuste, costura ou bordado: valor da sua hora, materiais, lucro e taxa do cartão. Calculadora grátis, sem cadastro.">
+<link rel="canonical" href="https://www.ateliepro.online/calculadora-preco-costura">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Calculadora de Preço de Costura Grátis | Ateliê Pro">
+<meta property="og:description" content="Calcule quanto cobrar por conserto, ajuste, costura ou bordado: valor da sua hora, materiais, lucro e taxa do cartão. Calculadora grátis, sem cadastro.">
+<meta property="og:url" content="https://www.ateliepro.online/calculadora-preco-costura">
+<meta property="og:site_name" content="Ateliê Pro">
+<meta property="og:image" content="https://www.ateliepro.online/dashboard-screenshot.png">
+<link rel="icon" href="https://www.ateliepro.online/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de preço de costura", "url": "https://www.ateliepro.online/calculadora-preco-costura", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "publisher": {"@type": "Organization", "name": "Ateliê Pro", "url": "https://www.ateliepro.online"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como calcular o preço de um conserto de roupa?", "acceptedAnswer": {"@type": "Answer", "text": "Descubra quanto vale sua hora (renda desejada + custos fixos do mês, divididos pelas horas trabalhadas), multiplique pelo tempo do serviço, some os materiais e aplique sua margem de lucro. A calculadora acima faz essa conta por você."}}, {"@type": "Question", "name": "Quanto deve ser a margem de lucro da costureira?", "acceptedAnswer": {"@type": "Answer", "text": "Muitas costureiras trabalham com margem entre 20% e 50% sobre o custo. Comece com 30% e ajuste conforme a procura e os preços da sua região."}}, {"@type": "Question", "name": "Como cobrar bordado por pontos?", "acceptedAnswer": {"@type": "Answer", "text": "Multiplique o número de pontos por mil pelo seu preço por mil pontos e some os materiais (peça, linha, entretela). Use o modo \"Por pontos\" da calculadora."}}, {"@type": "Question", "name": "Preciso incluir a taxa da maquininha no preço?", "acceptedAnswer": {"@type": "Answer", "text": "Se você aceita cartão, sim. Senão a taxa sai do seu lucro. A calculadora divide o preço pela parte que sobra depois da taxa para você receber o valor certo."}}, {"@type": "Question", "name": "A calculadora é grátis mesmo?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, é grátis e não precisa de cadastro. Se quiser salvar seus serviços com preço e usar em pedidos e orçamentos, teste o Ateliê Pro por 7 dias sem cartão."}}]}</script>
+<style>
+:root{
+  --ap-ink:#1c1530; --ap-muted:#5b5670; --ap-line:#e9e3f1; --ap-bg:#ffffff; --ap-soft:#faf7fd;
+  --ap-purple:#6b21a8; --ap-purple-700:#7e22ce; --ap-purple-50:#faf5ff; --ap-purple-100:#f3e8ff;
+  --ap-pink:#db2777; --ap-pink-700:#be185d; --ap-slate:#0f172a; --ap-ok:#15803d;
+  --ap-radius:16px; --ap-shadow:0 1px 2px rgba(28,21,48,.06),0 8px 24px rgba(107,33,168,.08);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ap-ink);background:var(--ap-bg);line-height:1.6;font-size:16px}
+:where(h1,h2,h3,p,ul,ol){margin:0}
+a{color:var(--ap-purple)}
+img{max-width:100%;height:auto}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;border-radius:8px;z-index:9}
+header.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.95);backdrop-filter:saturate(1.4) blur(6px);border-bottom:1px solid var(--ap-line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+header.top img{height:30px;width:auto;display:block}
+header.top nav{display:flex;align-items:center;gap:18px;font-size:14px}
+header.top nav a{color:var(--ap-ink);text-decoration:none}
+header.top nav a:hover{color:var(--ap-purple)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:12px 20px;font:600 15px/1.2 Poppins,system-ui,sans-serif;cursor:pointer;text-decoration:none;transition:background .16s,transform .16s,box-shadow .16s}
+.btn-pink{background:var(--ap-pink);color:#fff;box-shadow:0 6px 18px rgba(219,39,119,.28)}
+.btn-pink:hover{background:var(--ap-pink-700)}
+.btn-ghost{background:#fff;color:var(--ap-purple);border:1.5px solid var(--ap-purple-100)}
+.btn-ghost:hover{border-color:var(--ap-purple);background:var(--ap-purple-50)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[contenteditable]:focus-visible{outline:3px solid #c084fc;outline-offset:2px}
+.btn-sm{padding:9px 14px;font-size:14px}
+.hero{background:linear-gradient(135deg,#0f172a 0%,#6b21a8 52%,#0f172a 100%);color:#fff;padding:56px 0 64px}
+.hero .pill{display:inline-block;font-size:13px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);margin-bottom:16px}
+.hero h1{font-size:clamp(28px,4.4vw,44px);line-height:1.15;font-weight:700;letter-spacing:-.01em;max-width:820px}
+.hero p.lead{margin-top:14px;font-size:clamp(16px,2vw,19px);color:#e9defa;max-width:720px}
+.crumbs{font-size:13px;color:#d8c8f0;margin-bottom:10px}.crumbs a{color:#fff}
+main section{padding:48px 0}
+.card{background:#fff;border:1px solid var(--ap-line);border-radius:var(--ap-radius);box-shadow:var(--ap-shadow)}
+h2.sec{font-size:clamp(22px,3vw,30px);line-height:1.25;font-weight:700;margin-bottom:12px}
+p.sub{color:var(--ap-muted);max-width:720px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.grid3 .card{padding:20px}
+.grid3 h3{font-size:17px;margin-bottom:6px}
+.grid3 p{color:var(--ap-muted);font-size:15px}
+.prose{max-width:760px}
+.prose h2{font-size:clamp(22px,3vw,28px);margin:34px 0 10px;line-height:1.3}
+.prose h3{font-size:19px;margin:22px 0 8px}
+.prose p,.prose li{color:#36304a;margin-bottom:10px}
+.prose ul,.prose ol{padding-left:22px;margin-bottom:12px}
+.formula{background:var(--ap-purple-50);border:1px solid var(--ap-purple-100);border-radius:12px;padding:14px 16px;font-weight:600;color:var(--ap-purple);margin:10px 0 14px}
+details.faq{border:1px solid var(--ap-line);border-radius:12px;padding:14px 18px;margin-bottom:10px;background:#fff}
+details.faq summary{cursor:pointer;font-weight:600;list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";float:right;color:var(--ap-purple);font-weight:700}
+details.faq[open] summary::after{content:"–"}
+details.faq p{margin-top:8px;color:var(--ap-muted)}
+.cta{background:linear-gradient(135deg,#6b21a8,#0f172a);color:#fff;border-radius:20px;padding:34px 28px;display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta h2{font-size:clamp(21px,2.8vw,27px);line-height:1.25}
+.cta p{color:#e9defa;margin-top:6px}
+.cta small{display:block;color:#d8c8f0;margin-top:8px;font-size:13px;text-align:center}
+footer.foot{background:#0f172a;color:#cbd5e1;padding:40px 0 28px;margin-top:24px;font-size:14px}
+footer.foot .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px}
+footer.foot h4{color:#fff;font-size:14px;margin:0 0 10px}
+footer.foot a{color:#cbd5e1;text-decoration:none;display:block;padding:3px 0}
+footer.foot a:hover{color:#fff}
+footer.foot .copy{border-top:1px solid #1e293b;margin-top:24px;padding-top:16px;color:#94a3b8;font-size:13px}
+.muted{color:var(--ap-muted)}
+.note{font-size:13px;color:var(--ap-muted)}
+@media (max-width:860px){.grid3{grid-template-columns:1fr}footer.foot .cols{grid-template-columns:1fr}header.top nav .hide-sm{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.calc{display:grid;grid-template-columns:1.25fr .9fr;gap:20px;margin-top:-36px;position:relative}
+.calc .card{padding:22px}
+.step{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;margin:4px 0 14px}
+.step span{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ap-purple-100);color:var(--ap-purple);font-size:14px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field label{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+.field .hint{font-size:12.5px;color:var(--ap-muted);margin-top:4px}
+.inp{display:flex;align-items:center;border:1.5px solid var(--ap-line);border-radius:12px;background:#fff;overflow:hidden;transition:border-color .16s}
+.inp:focus-within{border-color:#a855f7}
+.inp b{padding:0 10px;color:var(--ap-muted);font-weight:500;font-size:14px;background:var(--ap-soft);align-self:stretch;display:flex;align-items:center}
+.inp input{border:0;outline:0;padding:11px 12px;font:500 16px Poppins,system-ui,sans-serif;width:100%;min-width:0;color:var(--ap-ink);background:transparent}
+.hourbox{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--ap-purple-50);border:1px solid var(--ap-purple-100);font-size:15px}
+.hourbox strong{color:var(--ap-purple);font-variant-numeric:tabular-nums}
+hr.div{border:0;border-top:1px solid var(--ap-line);margin:22px 0}
+.tabs{display:inline-flex;background:var(--ap-soft);border:1px solid var(--ap-line);border-radius:12px;padding:4px;margin-bottom:14px}
+.tabs button{border:0;background:transparent;padding:8px 14px;border-radius:9px;font:600 14px Poppins,system-ui,sans-serif;color:var(--ap-muted);cursor:pointer}
+.tabs button[aria-selected=true]{background:#fff;color:var(--ap-purple);box-shadow:0 1px 3px rgba(28,21,48,.12)}
+.result{position:sticky;top:84px;align-self:start}
+.result .price{font-size:44px;font-weight:700;color:var(--ap-purple);line-height:1.1;font-variant-numeric:tabular-nums;margin:6px 0 2px}
+.result .rounded{font-size:14px;color:var(--ap-muted)}
+.result dl{margin:18px 0 0;display:grid;grid-template-columns:1fr auto;gap:8px 12px;font-size:15px}
+.result dt{color:var(--ap-muted)}
+.result dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;font-weight:500}
+.result dd.tot{font-weight:700;color:var(--ap-ink)}
+.result .bar{height:10px;border-radius:99px;background:var(--ap-soft);overflow:hidden;display:flex;margin-top:16px}
+.result .bar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;color:var(--ap-muted);margin-top:8px}
+.legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;background:var(--c)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.saved{font-size:13px;color:var(--ap-ok);margin-top:8px;min-height:18px}
+.upsell{margin-top:18px;padding:14px;border-radius:12px;background:#fff7fb;border:1px solid #fbcfe8;font-size:14px}
+.upsell a{font-weight:600;color:var(--ap-pink)}
+.mbar{display:none}
+@media (max-width:860px){.calc{grid-template-columns:1fr;margin-top:-28px}.result{position:static;scroll-margin-top:80px}.fields{grid-template-columns:1fr}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:#fff;border-top:1px solid var(--ap-line);box-shadow:0 -6px 20px rgba(28,21,48,.08);padding:10px 16px;align-items:center;justify-content:space-between;gap:12px}
+ .mbar b{font-size:20px;color:var(--ap-purple);font-variant-numeric:tabular-nums}.mbar small{display:block;color:var(--ap-muted);font-size:12px}
+ body{padding-bottom:70px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+  <a href="https://www.ateliepro.online/" aria-label="Ateliê Pro, página inicial"><img src="https://www.ateliepro.online/logo-atelie-pro.png" alt="Ateliê Pro" width="120" height="30"></a>
+  <nav aria-label="Principal">
+    <a class="hide-sm" href="https://www.ateliepro.online/#funcionalidades">Funcionalidades</a>
+    <a class="hide-sm" href="https://www.ateliepro.online/#precos">Preços</a>
+    <a href="https://app.ateliepro.online/login">Entrar</a>
+    <a class="btn btn-pink btn-sm" href="https://app.ateliepro.online/cadastro?source=calculadora-preco-costura-header">Teste Grátis</a>
+  </nav>
+</div></header>
+
+<main id="conteudo">
+<div class="hero"><div class="wrap">
+  <div class="crumbs"><a href="https://www.ateliepro.online/">Ateliê Pro</a> › Ferramentas grátis › Calculadora de preço de costura</div>
+  <span class="pill">Ferramenta grátis • Sem cadastro</span>
+  <h1>Calculadora de preço de costura: descubra quanto cobrar</h1>
+  <p class="lead">Coloque o valor da sua hora, o tempo do serviço e os materiais. A calculadora mostra o preço certo pra cobrar em consertos, ajustes, costura sob medida e bordado.</p>
+</div></div>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="calc">
+  <form class="card" id="calc" onsubmit="return false" aria-label="Calculadora de preço">
+    <div class="step"><span>1</span> Quanto vale a sua hora</div>
+    <div class="fields">
+      <div class="field"><label for="renda">Quanto você quer ganhar por mês</label>
+        <div class="inp"><b>R$</b><input id="renda" inputmode="decimal" value="3.000"></div>
+        <div class="hint">Seu salário, livre dos custos.</div></div>
+      <div class="field"><label for="fixos">Custos fixos do mês</label>
+        <div class="inp"><b>R$</b><input id="fixos" inputmode="decimal" value="600"></div>
+        <div class="hint">Aluguel, luz, internet, MEI, manutenção.</div></div>
+      <div class="field"><label for="horas">Horas de costura por mês</label>
+        <div class="inp"><input id="horas" inputmode="decimal" value="140"><b>h</b></div>
+        <div class="hint">Só o tempo produzindo. Ex.: 7h × 20 dias.</div></div>
+    </div>
+    <div class="hourbox" aria-live="polite">Sua hora vale <strong id="vhora">R$ 0,00</strong> <span class="muted">(<span id="vmin">R$ 0,00</span> por minuto)</span></div>
+
+    <hr class="div">
+    <div class="step"><span>2</span> O serviço</div>
+    <div class="tabs" role="tablist" aria-label="Forma de cálculo">
+      <button type="button" role="tab" id="t-tempo" aria-selected="true" aria-controls="p-tempo">Por tempo (costura e ajustes)</button>
+      <button type="button" role="tab" id="t-pontos" aria-selected="false" aria-controls="p-pontos">Por pontos (bordado)</button>
+    </div>
+    <div id="p-tempo" role="tabpanel" aria-labelledby="t-tempo">
+      <div class="fields">
+        <div class="field"><label for="tempo">Tempo para fazer o serviço</label>
+          <div class="inp"><input id="tempo" inputmode="decimal" value="30"><b>min</b></div>
+          <div class="hint">Inclua tirar medida, provar e passar.</div></div>
+        <div class="field"><label for="mat1">Materiais usados</label>
+          <div class="inp"><b>R$</b><input id="mat1" inputmode="decimal" value="3"></div>
+          <div class="hint">Linha, zíper, botão, entretela…</div></div>
+      </div>
+    </div>
+    <div id="p-pontos" role="tabpanel" aria-labelledby="t-pontos" hidden>
+      <div class="fields">
+        <div class="field"><label for="pontos">Número de pontos do bordado</label>
+          <div class="inp"><input id="pontos" inputmode="numeric" value="8.000"><b>pontos</b></div></div>
+        <div class="field"><label for="milheiro">Seu preço por mil pontos</label>
+          <div class="inp"><b>R$</b><input id="milheiro" inputmode="decimal" value="1,50"></div></div>
+        <div class="field"><label for="mat2">Materiais (peça, linha, entretela)</label>
+          <div class="inp"><b>R$</b><input id="mat2" inputmode="decimal" value="4"></div></div>
+        <div class="field"><label for="prep">Tempo de preparo (opcional)</label>
+          <div class="inp"><input id="prep" inputmode="decimal" value="10"><b>min</b></div>
+          <div class="hint">Colocar no bastidor, trocar linha.</div></div>
+      </div>
+    </div>
+
+    <hr class="div">
+    <div class="step"><span>3</span> Lucro e taxas</div>
+    <div class="fields">
+      <div class="field"><label for="margem">Margem de lucro</label>
+        <div class="inp"><input id="margem" inputmode="decimal" value="30"><b>%</b></div>
+        <div class="hint">Comum entre 20% e 50%.</div></div>
+      <div class="field"><label for="taxa">Taxa do cartão</label>
+        <div class="inp"><input id="taxa" inputmode="decimal" value="0"><b>%</b></div>
+        <div class="hint">Deixe 0 se recebe só Pix ou dinheiro.</div></div>
+    </div>
+  </form>
+
+  <aside class="card result" id="res" aria-labelledby="res-t">
+    <div id="res-t" class="muted" style="font-weight:600">Preço sugerido</div>
+    <div class="price" id="preco" aria-live="polite">R$ 0,00</div>
+    <div class="rounded">Arredondando: <strong id="arred">R$ 0</strong></div>
+    <dl>
+      <dt>Mão de obra</dt><dd id="r-mao">R$ 0,00</dd>
+      <dt>Materiais</dt><dd id="r-mat">R$ 0,00</dd>
+      <dt>Lucro</dt><dd id="r-luc">R$ 0,00</dd>
+      <dt>Taxa do cartão</dt><dd id="r-tax">R$ 0,00</dd>
+      <dt style="font-weight:600;color:var(--ap-ink)">Total</dt><dd class="tot" id="r-tot">R$ 0,00</dd>
+    </dl>
+    <div class="bar" aria-hidden="true"><i id="b-mao" style="background:#7e22ce"></i><i id="b-mat" style="background:#c084fc"></i><i id="b-luc" style="background:#db2777"></i><i id="b-tax" style="background:#94a3b8"></i></div>
+    <div class="legend" aria-hidden="true"><span style="--c:#7e22ce">Mão de obra</span><span style="--c:#c084fc">Materiais</span><span style="--c:#db2777">Lucro</span><span style="--c:#94a3b8">Taxa</span></div>
+    <div class="actions">
+      <button type="button" class="btn btn-ghost btn-sm" id="copiar">Copiar resultado</button>
+      <button type="button" class="btn btn-ghost btn-sm" id="limpar">Restaurar exemplo</button>
+    </div>
+    <div class="saved" id="msg" role="status"></div>
+    <div class="upsell">Quer salvar esse preço como serviço e usar em pedidos e orçamentos? <a href="https://app.ateliepro.online/cadastro?source=calculadora-preco-costura-resultado">Teste o Ateliê Pro grátis →</a></div>
+  </aside>
+ </div>
+</div></section>
+
+<section><div class="wrap prose">
+  <h2>Como calcular o preço de um serviço de costura</h2>
+  <p>Cobrar "o que as outras cobram" é o jeito mais rápido de trabalhar muito e sobrar pouco. O preço certo sai de três números: quanto vale sua hora, quanto tempo o serviço leva e quanto você gasta de material.</p>
+  <h3>1. Descubra o valor da sua hora</h3>
+  <div class="formula">Valor da hora = (quanto quer ganhar + custos fixos) ÷ horas de costura no mês</div>
+  <p>Exemplo: quer ganhar R$ 3.000, tem R$ 600 de custos fixos e costura 140 horas por mês. Sua hora vale (3.000 + 600) ÷ 140 = <strong>R$ 25,71</strong>.</p>
+  <h3>2. Calcule o custo do serviço</h3>
+  <div class="formula">Custo = valor da hora × tempo do serviço + materiais</div>
+  <p>Uma barra de calça de 30 minutos com R$ 3 de linha: 25,71 × 0,5 + 3 = <strong>R$ 15,86</strong>.</p>
+  <h3>3. Coloque seu lucro e a taxa do cartão</h3>
+  <div class="formula">Preço = custo × (1 + margem) ÷ (1 − taxa do cartão)</div>
+  <p>Com 30% de lucro e sem cartão: 15,86 × 1,3 = <strong>R$ 20,61</strong>. Arredondando, R$ 21. Se a cliente pagar no cartão com 4% de taxa, o preço passa a R$ 21,47.</p>
+  <h3>E no bordado?</h3>
+  <p>No bordado é comum cobrar pelo número de pontos: <strong>pontos ÷ 1.000 × seu preço por mil pontos</strong>, mais a peça, a linha e a entretela. Use a aba "Por pontos" da calculadora.</p>
+  <h2>Erros que fazem a costureira cobrar barato</h2>
+  <ul>
+    <li><strong>Não contar o tempo de atendimento.</strong> Tirar medida, provar e conversar também é trabalho.</li>
+    <li><strong>Esquecer os custos fixos.</strong> Luz da máquina, aluguel e MEI entram no valor da hora.</li>
+    <li><strong>Absorver a taxa do cartão.</strong> 4% em cada venda vira um dia de trabalho por mês.</li>
+    <li><strong>Nunca reajustar.</strong> Revise sua tabela pelo menos uma vez por ano.</li>
+  </ul>
+  <p>Quer comparar com o mercado? Veja a <a href="https://www.ateliepro.online/tabela-precos-ajustes-roupa">tabela de preços de ajustes de roupa</a> e monte a sua.</p>
+  <h2>Perguntas frequentes</h2>
+  <details class="faq"><summary>Como calcular o preço de um conserto de roupa?</summary><p>Descubra quanto vale sua hora (renda desejada + custos fixos do mês, divididos pelas horas trabalhadas), multiplique pelo tempo do serviço, some os materiais e aplique sua margem de lucro. A calculadora acima faz essa conta por você.</p></details>
+<details class="faq"><summary>Quanto deve ser a margem de lucro da costureira?</summary><p>Muitas costureiras trabalham com margem entre 20% e 50% sobre o custo. Comece com 30% e ajuste conforme a procura e os preços da sua região.</p></details>
+<details class="faq"><summary>Como cobrar bordado por pontos?</summary><p>Multiplique o número de pontos por mil pelo seu preço por mil pontos e some os materiais (peça, linha, entretela). Use o modo "Por pontos" da calculadora.</p></details>
+<details class="faq"><summary>Preciso incluir a taxa da maquininha no preço?</summary><p>Se você aceita cartão, sim. Senão a taxa sai do seu lucro. A calculadora divide o preço pela parte que sobra depois da taxa para você receber o valor certo.</p></details>
+<details class="faq"><summary>A calculadora é grátis mesmo?</summary><p>Sim, é grátis e não precisa de cadastro. Se quiser salvar seus serviços com preço e usar em pedidos e orçamentos, teste o Ateliê Pro por 7 dias sem cartão.</p></details>
+</div></section>
+<section aria-label="Teste o Ateliê Pro"><div class="wrap">
+  <div class="cta">
+    <div><h2>Salve seus preços e pare de calcular toda vez</h2><p>No Ateliê Pro você cadastra cada serviço com o preço certo e usa em pedidos e orçamentos pelo WhatsApp.</p></div>
+    <div><a class="btn btn-pink" href="https://app.ateliepro.online/cadastro?source=calculadora-preco-costura-cta">Testar 7 dias grátis</a><small>Sem cartão de crédito</small></div>
+  </div>
+</div></section>
+
+</main>
+<div class="mbar" aria-hidden="true"><div><small>Preço sugerido</small><b id="m-preco">R$ 0,00</b></div><a class="btn btn-ghost btn-sm" href="#res">Ver detalhes</a></div>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><h4>Ateliê Pro</h4><p>O sistema de gestão para ateliês, confecções, estamparias e lojas de bordado.</p>
+      <a href="https://app.ateliepro.online/cadastro?source=ferramentas-rodape" style="color:#f9a8d4;margin-top:8px">Testar 7 dias grátis →</a></div>
+    <div><h4>Ferramentas grátis</h4>
+      <a href="https://www.ateliepro.online/calculadora-preco-costura">Calculadora de preço de costura</a>
+      <a href="https://www.ateliepro.online/tabela-precos-ajustes-roupa">Tabela de preços de ajustes</a>
+      <a href="https://www.ateliepro.online/modelo-ficha-tecnica-costura">Modelo de ficha técnica</a></div>
+    <div><h4>Soluções</h4>
+      <a href="https://www.ateliepro.online/sistema-para-atelie-de-costura">Sistema para ateliê de costura</a>
+      <a href="https://www.ateliepro.online/app-para-costureira">App para costureira</a>
+      <a href="https://www.ateliepro.online/sistema-para-estamparia">Sistema para estamparia</a>
+      <a href="https://www.ateliepro.online/sistema-para-bordado">Sistema para bordado</a>
+      <a href="https://www.ateliepro.online/sistema-para-confeccao-de-uniformes">Sistema para uniformes</a></div>
+  </div>
+  <div class="copy">© 2026 Ateliê Pro. Todos os direitos reservados.</div>
+</div></footer>
+
+<script>
+(function(){
+  const $=id=>document.getElementById(id);
+  const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+  function num(id){let s=($(id).value||'').toString().trim().replace(/\s|R\$|%/g,'');
+    if(s.includes(',')) s=s.replace(/\./g,'').replace(',','.'); else if(/^\d{1,3}(\.\d{3})+$/.test(s)) s=s.replace(/\./g,'');
+    const n=parseFloat(s); return isFinite(n)&&n>0?n:0;}
+  let modo='tempo';
+  const KEY='ap-calc-v1', ids=['renda','fixos','horas','tempo','mat1','pontos','milheiro','mat2','prep','margem','taxa'];
+  const ex={}; ids.forEach(i=>ex[i]=$(i).value);
+  try{const s=JSON.parse(localStorage.getItem(KEY)||'null'); if(s){ids.forEach(i=>{if(s[i]!=null)$(i).value=s[i];}); if(s.modo)modo=s.modo;}}catch(e){}
+  function setModo(m){modo=m; const t=m==='tempo';
+    $('t-tempo').setAttribute('aria-selected',t); $('t-pontos').setAttribute('aria-selected',!t);
+    $('p-tempo').hidden=!t; $('p-pontos').hidden=t; calc();}
+  $('t-tempo').onclick=()=>setModo('tempo'); $('t-pontos').onclick=()=>setModo('pontos');
+  let last='';
+  function calc(){
+    const horas=num('horas'); const vh=horas?(num('renda')+num('fixos'))/horas:0;
+    $('vhora').textContent=brl(vh); $('vmin').textContent=brl(vh/60);
+    let mao=0, mat=0;
+    if(modo==='tempo'){mao=vh*num('tempo')/60; mat=num('mat1');}
+    else{mao=num('pontos')/1000*num('milheiro')+vh*num('prep')/60; mat=num('mat2');}
+    const custo=mao+mat, luc=custo*num('margem')/100, tx=Math.min(num('taxa'),90)/100;
+    const preco=tx?(custo+luc)/(1-tx):custo+luc, taxa=Math.max(0,Math.round((preco-custo-luc)*100)/100);
+    $('preco').textContent=brl(preco); $('m-preco').textContent=brl(preco); $('arred').textContent=brl(Math.ceil(preco));
+    $('r-mao').textContent=brl(mao); $('r-mat').textContent=brl(mat); $('r-luc').textContent=brl(luc); $('r-tax').textContent=brl(taxa); $('r-tot').textContent=brl(preco);
+    const p=v=>preco?(v/preco*100)+'%':'0';
+    $('b-mao').style.width=p(mao); $('b-mat').style.width=p(mat); $('b-luc').style.width=p(luc); $('b-tax').style.width=p(taxa);
+    last=`Preço sugerido: ${brl(preco)} (arredondado ${brl(Math.ceil(preco))})\nMão de obra: ${brl(mao)}\nMateriais: ${brl(mat)}\nLucro: ${brl(luc)}\nTaxa do cartão: ${brl(taxa)}\nValor da hora: ${brl(vh)}\nCalculado em ateliepro.online/calculadora-preco-costura`;
+    try{const s={modo}; ids.forEach(i=>s[i]=$(i).value); localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}
+  }
+  ids.forEach(i=>$(i).addEventListener('input',calc));
+  $('copiar').onclick=async()=>{try{await navigator.clipboard.writeText(last); $('msg').textContent='Resultado copiado.';}catch(e){$('msg').textContent='Não deu pra copiar automaticamente.';} setTimeout(()=>$('msg').textContent='',2500);};
+  $('limpar').onclick=()=>{ids.forEach(i=>$(i).value=ex[i]); setModo('tempo');};
+  setModo(modo);
+})();
+</script>
+</body></html>
