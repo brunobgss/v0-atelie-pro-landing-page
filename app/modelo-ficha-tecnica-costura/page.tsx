@@ -13,6 +13,7 @@ export default async function Page() {
     process.cwd(),
     "public/tools/modelo-ficha-tecnica-costura/index.html"
   )
+
   const htmlContent = fs.readFileSync(filePath, "utf-8")
 
   return (
