@@ -1,16 +1,16 @@
-"use client"
-
-import { useEffect } from "react"
-
 export default function Page() {
-  useEffect(() => {
-    // Redirect to the static HTML file
-    window.location.href = "/tools/modelo-ficha-tecnica-costura/"
-  }, [])
-
   return (
-    <div className="flex items-center justify-center min-h-screen">
-      <p>Redirecionando...</p>
-    </div>
+    <html>
+      <head>
+        <meta httpEquiv="refresh" content="0; url=/tools/modelo-ficha-tecnica-costura/" />
+        <title>Redirecionando...</title>
+      </head>
+      <body>
+        <p>
+          Se você não for redirecionado automaticamente,{" "}
+          <a href="/tools/modelo-ficha-tecnica-costura/">clique aqui</a>.
+        </p>
+      </body>
+    </html>
   )
 }
