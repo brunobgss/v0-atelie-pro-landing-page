@@ -53,14 +53,14 @@ export const metadata: Metadata = {
   },
   generator: "v0.app",
   alternates: {
-    canonical: "https://ateliepro.online",
+    canonical: "https://www.ateliepro.online",
   },
   openGraph: {
     title: "Sistema para Gestão de Ateliê e Confecção | Ateliê Pro",
     description:
       "Sistema completo para gestão de ateliê e confecção. ERP criativo com emissor de NF-e, calculadora de precificação e integração WhatsApp. Teste grátis por 7 dias.",
     type: "website",
-    url: "https://ateliepro.online",
+    url: "https://www.ateliepro.online",
     siteName: "Ateliê Pro",
     locale: "pt_BR",
     images: [
@@ -126,8 +126,8 @@ const structuredData = {
     "worstRating": "1"
   },
   "description": "ERP criativo para ateliês, bordados e confecções que centraliza pedidos, precificação inteligente, integração WhatsApp e emissor de notas fiscais.",
-  "url": "https://ateliepro.online",
-  "screenshot": "https://ateliepro.online/dashboard-screenshot.png",
+  "url": "https://www.ateliepro.online",
+  "screenshot": "https://www.ateliepro.online/dashboard-screenshot.png",
   "featureList": [
     "Calculadora de Precificação Profissional",
     "Integração WhatsApp Business",
