@@ -1,25 +1,16 @@
-import fs from "fs"
-import path from "path"
+"use client"
 
-export const metadata = {
-  title: "Modelo de Ficha Técnica para Costura | Ateliê Pro",
-  description:
-    "Modelo digital de ficha técnica para costura, pronta para imprimir e usar. Especificações, medidas e observações do pedido.",
-  robots: "index, follow",
-}
+import { useEffect } from "react"
 
-export default async function Page() {
-  const filePath = path.join(
-    process.cwd(),
-    "public/tools/modelo-ficha-tecnica-costura/index.html"
-  )
-
-  const htmlContent = fs.readFileSync(filePath, "utf-8")
+export default function Page() {
+  useEffect(() => {
+    // Redirect to the static HTML file
+    window.location.href = "/tools/modelo-ficha-tecnica-costura/"
+  }, [])
 
   return (
-    <div
-      dangerouslySetInnerHTML={{ __html: htmlContent }}
-      suppressHydrationWarning
-    />
+    <div className="flex items-center justify-center min-h-screen">
+      <p>Redirecionando...</p>
+    </div>
   )
 }
