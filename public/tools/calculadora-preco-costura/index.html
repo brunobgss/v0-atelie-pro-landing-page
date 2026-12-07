@@ -319,4 +319,30 @@ hr.div{border:0;border-top:1px solid var(--ap-line);margin:22px 0}
   setModo(modo);
 })();
 </script>
+<style>
+.wa-floating{position:fixed;bottom:24px;right:16px;z-index:50;opacity:0;transform:translateY(24px);transition:all .3s ease-out;pointer-events:none}
+.wa-floating.show{opacity:1;transform:translateY(0);pointer-events:auto}
+@media (max-width:860px){.wa-floating{bottom:calc(24px + 80px)}}
+@media (min-width:640px){.wa-floating{bottom:32px;right:32px}}
+.wa-link{display:inline-flex;align-items:center;gap:12px;border-radius:9999px;background:#25D366;padding:12px 20px;text-decoration:none;font-weight:600;font-size:14px;color:#fff;box-shadow:0 20px 25px -5px rgba(37,211,102,.3);transition:transform .3s,box-shadow .3s}
+.wa-link:hover{transform:translateY(-4px);box-shadow:0 25px 30px -5px rgba(37,211,102,.5)}
+.wa-icon{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.2)}
+.wa-text{display:none}
+@media (min-width:640px){.wa-text{display:flex;flex-direction:column;text-align:left}.wa-label{font-size:11px;text-transform:uppercase;letter-spacing:.04em;opacity:.8}.wa-main{font-size:14px;font-weight:600}}
+.wa-info{display:flex;align-items:center;border-radius:9999px;background:rgba(15,23,42,.8);padding:8px 16px;font-size:12px;color:#fff;backdrop-filter:blur(4px);margin-top:12px;text-align:center}
+</style>
+<div class="wa-floating" id="wa-floating">
+<a href="https://wa.me/5561982321534" target="_blank" rel="noopener noreferrer" class="wa-link" data-analytics="floating-whatsapp" aria-label="Falar com o time do Ateliê Pro pelo WhatsApp">
+<span class="wa-icon">💬</span>
+<span class="wa-text"><span class="wa-label">Precisa de ajuda?</span><span class="wa-main">Fale no WhatsApp</span></span>
+<span style="display:block;font-size:14px;font-weight:600;margin:0;padding:0">WhatsApp</span>
+</a>
+<div class="wa-info">Atendimento comercial 9h-18h (BRT)</div>
+</div>
+<script>
+const waBtn=document.getElementById('wa-floating');
+function showWA(){if(window.scrollY>120)waBtn.classList.add('show');else waBtn.classList.remove('show')}
+window.addEventListener('scroll',showWA,{passive:true});
+showWA();
+</script>
 </body></html>
