@@ -1,11 +1,24 @@
-"use client"
+import fs from "fs"
+import path from "path"
 
-export default function Page() {
+export const metadata = {
+  title: "Tabela de Preços de Ajustes de Roupa | Ateliê Pro",
+  description:
+    "Tabela de referência de preços para ajustes e consertos de roupas. Consulte preços sugeridos por tipo de serviço.",
+  robots: "index, follow",
+}
+
+export default async function Page() {
+  const filePath = path.join(
+    process.cwd(),
+    "public/tools/tabela-precos-ajustes-roupa/index.html"
+  )
+  const htmlContent = fs.readFileSync(filePath, "utf-8")
+
   return (
-    <iframe
-      src="/tools/tabela-precos-ajustes-roupa/"
-      className="w-full h-screen border-0"
-      title="Tabela de Preços de Ajustes de Roupa"
+    <div
+      dangerouslySetInnerHTML={{ __html: htmlContent }}
+      suppressHydrationWarning
     />
   )
 }
